@@ -1,5 +1,7 @@
 import telebot
+import os
 
-TOKEN = "9206569570:AAHUtZ3dCE4UqyeKa_OFXx6s22Y6xUky29Y"
+TOKEN = os.getenv("BOT_TOKEN")
+
 
 print("--- ТЕРМІНАЛ ПЕРЕЗАВАНТАЖЕНО ---")
